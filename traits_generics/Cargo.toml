@@ -1,0 +1,5 @@
+[package]
+name = "traits_generics"
+version = "0.1.0"
+edition = "2021"
+description = "Rust traits and generics"

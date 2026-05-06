@@ -1,0 +1,11 @@
+[workspace]
+members = [
+    "basics",
+    "ownership",
+    "structs_enums",
+    "traits_generics",
+    "error_handling",
+    "collections",
+    "closures_iterators",
+]
+resolver = "2"

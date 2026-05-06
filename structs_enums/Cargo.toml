@@ -1,0 +1,5 @@
+[package]
+name = "structs_enums"
+version = "0.1.0"
+edition = "2021"
+description = "Rust structs, enums, and pattern matching"
